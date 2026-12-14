@@ -1,0 +1,8 @@
+ref,role,enabled,enrolled,enforced,exception_until
+A-0001,admin,yes,yes,yes,
+A-0002,member,yes,yes,no,
+A-0003,admin,yes,unknown,yes,
+A-0004,member,yes,no,no,2026-12-12
+A-0005,member,yes,no,no,2026-12-13
+A-0006,member,no,no,no,
+A-0007,member,yes,yes,yes,
