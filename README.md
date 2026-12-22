@@ -1,8 +1,17 @@
 # MFA Coverage Review
 
+[![Offline regression tests](https://github.com/dkupratis-debug/mfa-coverage-review/actions/workflows/test.yml/badge.svg)](https://github.com/dkupratis-debug/mfa-coverage-review/actions/workflows/test.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **How many enabled accounts have evidence of both enrollment and enforcement?** A registration report alone cannot answer that. This Python CLI separates confirmed coverage, missing evidence, policy gaps and dated exceptions. It reads one offline CSV and never connects to a directory.
 
 [Try the fictional sample](examples/review.csv) · [Review the decision logic](review.py) · [See regression cases](test_review.py) · [Data handling](SECURITY.md)
+
+## Demo
+
+![Terminal recording of python3 review.py examples/review.csv --as-of 2026-12-13 on the fictional sample, printing Covered 2/6 (33.33%) with gap, expired, exception and unknown findings, then exit code 1](assets/demo.gif)
+
+Recorded run of `python3 review.py examples/review.csv --as-of 2026-12-13` against the included fictional sample. The CLI reports 2 of 6 enabled accounts covered (33.33%), lists the gap, expired, exception and unknown findings, and exits with code 1 because review is required.
 
 ## Run the example
 
